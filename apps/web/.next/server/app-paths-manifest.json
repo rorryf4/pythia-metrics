@@ -1,0 +1,5 @@
+{
+  "/api/pythia/football/game/[id]/route": "app/api/pythia/football/game/[id]/route.js",
+  "/api/pythia/football/games/route": "app/api/pythia/football/games/route.js",
+  "/pythia/football/page": "app/pythia/football/page.js"
+}

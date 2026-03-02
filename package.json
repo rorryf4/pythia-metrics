@@ -1,0 +1,9 @@
+{
+  "name": "@aetherlabs/pythia-root",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev:engine": "cd apps/engine && pnpm dev"
+  },
+  "packageManager": "pnpm@10.14.0"
+}
